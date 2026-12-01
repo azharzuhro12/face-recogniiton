@@ -19,6 +19,7 @@ Sistem pengenalan wajah (*face recognition*) real-time berbasis Deep Learning me
 ---
 
 ## Daftar Isi
+- [Permasalahan & Tujuan](#permasalahan--tujuan)
 - [Gambaran Umum](#gambaran-umum)
 - [Fitur Utama](#fitur-utama)
 - [Alur Kerja Sistem (Pipeline)](#alur-kerja-sistem-pipeline)
@@ -28,6 +29,22 @@ Sistem pengenalan wajah (*face recognition*) real-time berbasis Deep Learning me
 - [Panduan Penggunaan](#panduan-penggunaan)
 - [Konfigurasi & Hyperparameter](#konfigurasi--hyperparameter)
 - [Lisensi & Kontribusi](#lisensi--kontribusi)
+
+---
+
+## Permasalahan & Tujuan
+
+### Latar Belakang & Permasalahan
+Di lingkungan kampus berasrama / kampus dengan sistem perizinan ketat, proses verifikasi identitas mahasiswa saat **keluar kampus** umumnya masih dilakukan secara manual (pengecekan kartu identitas/buku izin oleh petugas pos jaga). Pendekatan manual ini menimbulkan beberapa kendala operasional:
+1. **Antrean & Keterlambatan di Gerbang:** Pemeriksaan identitas satu per satu secara manual memperlambat arus keluar mahasiswa pada jam sibuk.
+2. **Risiko Penyalahgunaan Identitas:** Kartu identitas fisik dapat dipinjamkan atau disalahgunakan oleh orang lain (*titip izin*), sehingga sulit memastikan bahwa individu yang keluar benar-benar pemilik izin yang sah.
+3. **Pencatatan Tidak Konsisten:** Pencatatan log keluar secara manual rawan kesalahan ketik dan menyulitkan audit keamanan kampus.
+
+### Tujuan Sistem
+Proyek ini dibangun sebagai prototipe **sistem verifikasi wajah real-time untuk kontrol akses keluar kampus** dengan tujuan:
+- **Otomatisasi Verifikasi Identitas:** Memverifikasi wajah mahasiswa secara cepat dan *contactless* melalui kamera gerbang menggunakan **MTCNN** dan **FaceNet**.
+- **Pencegahan Akses Tidak Sah:** Membedakan identitas terdaftar (`distance < 0.40`) dari individu tidak terdaftar (`unknown`) secara objektif berbasis *Cosine Distance* pada embedding 128-dimensi.
+- **Efisiensi Operasional Keamanan:** Mempercepat proses pemeriksaan di pos keluar kampus sekaligus menjaga akurasi verifikasi pada berbagai kondisi pencahayaan dan sudut wajah.
 
 ---
 
