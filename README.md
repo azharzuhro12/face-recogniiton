@@ -10,6 +10,14 @@ Sistem pengenalan wajah (*face recognition*) real-time berbasis Deep Learning me
 
 ---
 
+## 🎥 Demo Real-Time
+
+![Real-Time Face Recognition Demo](assets/demo_face_recognition.jpg)
+
+*Contoh inferensi live camera OpenCV + MTCNN + FaceNet: identitas terdaftar terverifikasi (`azhar`, Cosine Distance `0.38 < 0.40`) sementara wajah tidak terdaftar otomatis ditandai `unknown`.*
+
+---
+
 ## 📌 Daftar Isi
 - [Gambaran Umum](#-gambaran-umum)
 - [Fitur Utama](#-fitur-utama)
