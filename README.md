@@ -10,7 +10,7 @@ Sistem pengenalan wajah (*face recognition*) real-time berbasis Deep Learning me
 
 ---
 
-## 🎥 Demo Real-Time
+## Demo Real-Time
 
 ![Real-Time Face Recognition Demo](assets/demo_face_recognition.jpg)
 
@@ -18,20 +18,20 @@ Sistem pengenalan wajah (*face recognition*) real-time berbasis Deep Learning me
 
 ---
 
-## 📌 Daftar Isi
-- [Gambaran Umum](#-gambaran-umum)
-- [Fitur Utama](#-fitur-utama)
-- [Alur Kerja Sistem (Pipeline)](#-alur-kerja-sistem-pipeline)
-- [Struktur Direktori](#-struktur-direktori)
-- [Prasyarat & Instalasi](#-prasyarat--instalasi)
-- [Download Pretrained Model](#-download-pretrained-model)
-- [Panduan Penggunaan](#-panduan-penggunaan)
-- [Konfigurasi & Hyperparameter](#-konfigurasi--hyperparameter)
-- [Lisensi & Kontribusi](#-lisensi--kontribusi)
+## Daftar Isi
+- [Gambaran Umum](#gambaran-umum)
+- [Fitur Utama](#fitur-utama)
+- [Alur Kerja Sistem (Pipeline)](#alur-kerja-sistem-pipeline)
+- [Struktur Direktori](#struktur-direktori)
+- [Prasyarat & Instalasi](#prasyarat--instalasi)
+- [Download Pretrained Model](#download-pretrained-model)
+- [Panduan Penggunaan](#panduan-penggunaan)
+- [Konfigurasi & Hyperparameter](#konfigurasi--hyperparameter)
+- [Lisensi & Kontribusi](#lisensi--kontribusi)
 
 ---
 
-## 📖 Gambaran Umum
+## Gambaran Umum
 
 Proyek ini menyediakan pipeline *end-to-end* yang modular dan siap pakai untuk pengenalan wajah:
 1. **Deteksi & Crop Wajah**: Mengidentifikasi posisi wajah dan bounding box secara otomatis dari gambar atau feed webcam menggunakan MTCNN.
@@ -41,17 +41,17 @@ Proyek ini menyediakan pipeline *end-to-end* yang modular dan siap pakai untuk p
 
 ---
 
-## ✨ Fitur Utama
+## Fitur Utama
 
-- 🔍 **Deteksi Wajah Akurat**: Menggunakan MTCNN yang handal mendeteksi orientasi wajah dan kondisi pencahayaan yang variatif.
-- 🧠 **Deep Feature Representation**: Memanfaatkan model FaceNet berbobot pretrained untuk menghasilkan embedding wajah yang diskriminatif.
-- ⚡ **Inferensi Real-Time**: Terintegrasi langsung dengan webcam untuk identifikasi langsung (*live stream*).
-- 📦 **Penyimpanan Modular**: Database embedding disimpan dalam format serialisasi biner (`pickle`) yang ringan dan cepat dimuat.
-- 🎯 **Thresholding Fleksibel**: Kemudahan dalam mengatur toleransi jarak kemiripan (*recognition threshold*) dan tingkat keyakinan deteksi (*detection confidence*).
+- **Deteksi Wajah Akurat**: Menggunakan MTCNN yang handal mendeteksi orientasi wajah dan kondisi pencahayaan yang variatif.
+- **Deep Feature Representation**: Memanfaatkan model FaceNet berbobot pretrained untuk menghasilkan embedding wajah yang diskriminatif.
+- **Inferensi Real-Time**: Terintegrasi langsung dengan webcam untuk identifikasi langsung (*live stream*).
+- **Penyimpanan Modular**: Database embedding disimpan dalam format serialisasi biner (`pickle`) yang ringan dan cepat dimuat.
+- **Thresholding Fleksibel**: Kemudahan dalam mengatur toleransi jarak kemiripan (*recognition threshold*) dan tingkat keyakinan deteksi (*detection confidence*).
 
 ---
 
-## 🔄 Alur Kerja Sistem (Pipeline)
+## Alur Kerja Sistem (Pipeline)
 
 ```
 [ Dataset Foto Wajah ] 
@@ -82,7 +82,7 @@ Proyek ini menyediakan pipeline *end-to-end* yang modular dan siap pakai untuk p
 
 ---
 
-## 📂 Struktur Direktori
+## Struktur Direktori
 
 ```text
 face-recognition/
@@ -111,7 +111,7 @@ face-recognition/
 
 ---
 
-## 🚀 Prasyarat & Instalasi
+## Prasyarat & Instalasi
 
 ### 1. Prasyarat Sistem
 - **Python**: `3.7.16` (sangat disarankan untuk kompatibilitas TensorFlow 1.15 dan Keras 2.3)
@@ -154,12 +154,12 @@ pip install opencv-python scipy
 
 ---
 
-## 📥 Download Pretrained Model
+## Download Pretrained Model
 
 Model FaceNet (`facenet_keras.h5`) tidak disimpan langsung di repositori karena ukuran filenya yang besar.
 
 1. Unduh bobot model melalui tautan berikut:  
-   👉 **[Download facenet_keras.h5 via Google Drive](https://drive.google.com/file/d/1v2XQXSTJjjSOm6ElAP3ZUGOaE3CJBdJ0/view?usp=drive_link)**
+    **[Download facenet_keras.h5 via Google Drive](https://drive.google.com/file/d/1v2XQXSTJjjSOm6ElAP3ZUGOaE3CJBdJ0/view?usp=drive_link)**
 2. Letakkan file hasil unduhan langsung di root direktori proyek dengan nama:
    ```text
    facenet_keras.h5
@@ -167,7 +167,7 @@ Model FaceNet (`facenet_keras.h5`) tidak disimpan langsung di repositori karena 
 
 ---
 
-## 🎮 Panduan Penggunaan
+## Panduan Penggunaan
 
 ### Langkah 1: Siapkan Dataset Wajah
 1. Buat folder `data/Faces/` jika belum ada.
@@ -207,7 +207,7 @@ python face_recognizer.py
 
 ---
 
-## ⚙️ Konfigurasi & Hyperparameter
+## Konfigurasi & Hyperparameter
 
 Anda dapat menyesuaikan parameter deteksi dan toleransi pencocokan langsung pada file `face_recognizer.py`:
 
@@ -221,7 +221,7 @@ Anda dapat menyesuaikan parameter deteksi dan toleransi pencocokan langsung pada
 ---
 
 
-## 📄 Lisensi & Kontribusi
+## Lisensi & Kontribusi
 
 Proyek ini dibuat untuk tujuan edukasi, penelitian, dan pengembangan sistem Computer Vision.
 
